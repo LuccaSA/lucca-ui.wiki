@@ -1,4 +1,3 @@
-#Layout
 La disposition proposée par timmi, avec menu vertical à droite et en-tête aux couleurs de l'application a été partagée dans Lucca-UI.
 
 ##Sidebar et main-content
