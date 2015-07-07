@@ -1,4 +1,4 @@
-La disposition proposée par timmi, avec menu vertical à droite et en-tête aux couleurs de l'application a été partagée dans Lucca-UI.
+La disposition proposée par timmi, avec menu vertical à gauche et en-tête aux couleurs de l'application a été partagée dans Lucca-UI.
 
 ##Sidebar et main-content
 Voici la structure à adopter (remplacer ce qui se trouve entre @ par ce que vous voulez) :
