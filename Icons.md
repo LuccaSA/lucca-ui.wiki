@@ -1,4 +1,4 @@
-All icons used in Lucca-UI come from the "lucca-icons" font, courtesy of Lucca.
+All icons used in Lucca-UI come from the "lucca-icons" font that comes with the framework, courtesy of Lucca.
 
 ## Displaying an icon
 
@@ -37,3 +37,8 @@ Finally, you can display an icon using the `data-lucca-icon` attribute this way 
 
 ##### Example
 `<button data-lucca-icon="s">Edit</button>`
+
+
+---
+
+All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !
