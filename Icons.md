@@ -22,3 +22,11 @@ Depending on its alignement, the icon will have a side margin to "push" the foll
 You can add the icon to an element directly in your less file with the `.mixin-icon(@letter, @side)` mixin.
 
 The mixin takes two parameters : (1) the actual letter of the icon (cf the [demo page](http://luccasa.github.io/lucca-ui#icons)) and (2) the position of the icon ("left" or "right"), which defaults to left.
+
+##### Example
+``` css
+.edit-button {
+    .lucca-button;
+    .mixin-icon("s", right);
+}
+```
