@@ -4,7 +4,7 @@ There are several different button styles :
 
 - The basic (default) `lucca-button`
 - The simple-link-lookalike `lucca-button flat`
-- The modern `lucca-button wire`
+- The modern looking `lucca-button wire`
 
 - The bonus `fake` one, which a little peculiar : it makes an element the exact same size than a lucca-button without making it look like a button.
 
