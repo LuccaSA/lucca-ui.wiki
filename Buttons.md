@@ -25,3 +25,6 @@ Adding the `white` class makes the button white (which is the default) and `grey
 
 ##### Lucca specifics
 You can also use the `yellow` class to display a button in Lucca primary color.
+
+### Utilities
+There are two useful mixins you may want to use : `reset-links` (to be used on the link element) and `reset-buttons` (to be used on the button element).
