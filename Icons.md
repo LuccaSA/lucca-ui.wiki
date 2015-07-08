@@ -41,4 +41,4 @@ Finally, you can display an icon using the `data-lucca-icon` attribute this way 
 
 ---
 
-All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !
+*All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !*
