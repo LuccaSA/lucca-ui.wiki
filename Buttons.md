@@ -21,5 +21,5 @@ Adding the `white` class makes the button white (which is the default) and `grey
 
 `@color-error`, `@color-warning` and `@color-success`
 
-**Lucca specifics**
+##### Lucca specifics
 You can also use the `yellow` class to display a button in Lucca primary color.
