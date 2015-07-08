@@ -30,3 +30,10 @@ The mixin takes two parameters : (1) the actual letter of the icon (cf the [demo
     .mixin-icon("s", right);
 }
 ```
+
+### Using the attribute
+
+Finally, you can display an icon using the `data-lucca-icon` attribute this way : `data-lucca-icon="{iconLetter}"`;
+
+##### Example
+`<button data-lucca-icon="s">Edit</button>`
