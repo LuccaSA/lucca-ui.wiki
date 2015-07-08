@@ -4,13 +4,22 @@
 - The simple-link-lookalike `lucca-button flat`
 - The modern `lucca-button wire`
 
+- The bonus `fake` one, which a little peculiar : it makes an element the exact same size than a lucca-button without making it look like a button.
+
 ##### Big juicy button
 Adding the `large` class to any button will make it... larger !
 
 ##### Icons support
 Of course, all `lucca-button(s)` support lucca icons. To display an icon on the right-side of a button, just write down `<button class="lucca-button lucca-icon-right lucca-icon-edit">Edit</button>`. [More info on icons here](https://github.com/LuccaSA/lucca-ui/wiki/Icons).
 
-#### Colors
+##### Colors
 Lucca-UI comes with a variety of different colours. Among them, the most important ones are the `@color-primary` and `@color-secondary` (less variables which can be overriden).
 
 Thus, to have a button be in the primary color, just add the `primary` class to it ; and same goes with `secondary`.
+
+Adding the `white` class makes the button white (which is the default) and `grey` makes the button in the `@color-grey` color.
+
+`@color-error`, `@color-warning` and `@color-success`
+
+**Lucca specifics**
+You can also use the `yellow` class to display a button in Lucca primary color.
