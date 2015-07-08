@@ -1,1 +1,0 @@
-*All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !*
