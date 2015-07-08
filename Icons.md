@@ -13,6 +13,10 @@ By default, icons will be aligned on the left of your element. May you want to a
 ##### Only the icon, please
 Depending on its alignement, the icon will have a side margin to "push" the following / preceding text. If you only want the icon, please add the bonus `solo-icon` class to your element.
 
+##### Example
+
+`<button class="lucca-button lucca-icon-right lucca-icon-edit">Edit</button>`
+
 ### Using the mixin
 
 You can add the icon to an element directly in your less file with the `.mixin-icon(@letter, @side)` mixin.
