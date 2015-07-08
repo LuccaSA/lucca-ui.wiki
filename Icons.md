@@ -10,5 +10,5 @@ To get the actual name of the icon you want to display, you can check the cheats
 ##### Icon position
 By default, icons will be aligned on the left of your element. May you want to align it to the left, you can replace the `lucca-icon` class by the `lucca-icon-right` one. You thus would get `class="lucca-icon-right lucca-icon-{iconName}"`.
 
-#### Only the icon, please
+##### Only the icon, please
 Depending on its alignement, the icon will have a side margin to "push" the following / preceding text. If you only want the icon, please add the bonus `solo-icon` class to your element.
