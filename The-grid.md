@@ -19,8 +19,15 @@ The grid has 4 different customisable break-points:
 - `tablet`: screens larger than mobile but smaller than 992px
 - `desktop`: screens under 1200px width
 - `large`: screens over 1200px
+
 Based on these breakpoints, you can define the actual size of a `.column` element depending on the device screensize: the `lui column mobile-6 tablet-4 desktop-3 large-2` classes will make an element take 1/2 of the screen width on mobiles, 1/3 on tablets, 1/4 on desktops and 1/6 on large screens.
 
 #### Spaced or not?
 
-By default, the grid has no gutter (!) but it can be given to a specific column (`.lui.col` element) or all the columns in a given container (`.lui.container`) with the `spaced` css class.
+By default, the grid has no gutter (!) but it can be given to a specific column or all the columns in a given container with the `spaced` css class.
+
+#### Responsive reordering
+
+You can reorder column positions depending on the device thanks to the `{device}-push-{x}` and `{device}-pull-{x}` classes.
+
+Pushing means moving the column to the right by a distance defined by the x variable (the number of columns). Pulling works the other way around.
