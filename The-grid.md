@@ -31,3 +31,9 @@ By default, the grid has no gutter (!) but it can be given to a specific column 
 You can reorder column positions depending on the device thanks to the `{device}-push-{x}` and `{device}-pull-{x}` classes.
 
 Pushing means moving the column to the right by a distance defined by the x variable (the number of columns). Pulling works the other way around.
+
+
+## Components support
+
+#### Menu
+Giving a `lui menu` the `container` class will all its containing items respect your application grid.
