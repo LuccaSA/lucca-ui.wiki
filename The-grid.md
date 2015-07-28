@@ -3,13 +3,13 @@
 The grid shipped with Lucca-UI is a fully customisable responsive procedural grid.
 
 #### Container width
-The container is defined with the `.lui.container` classes.
+The container is defined with the `lui container` classes.
 It defaults to a fluid container with a 3em side margins. But you can:
 - get rid of the margins by giving it the `fitted` class
 - make it a fixed-sized container by overriding the @container-width variable in your `grid.overrides.less` theme file
 
 #### Columns
-The columns are defined with the `.lui.column` classes (the `lui` class is optional here).
+The columns are defined with the `lui column` classes (the `lui` class is optional here).
 By default, the grid is 12-columns based, but you can change this number by changing the @columns variable value.
 
 #### Break-points
