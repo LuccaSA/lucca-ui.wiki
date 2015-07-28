@@ -1,6 +1,16 @@
 *Note: Don't want/need this component? Just add `@enable: false` to `{yourThemePath}/{yourTheme}/definitions/grid.overrides.less`.*
 
-The grid shipped with Lucca-UI is a fully customisable responsive procedural grid. It defaults to a fluid 100% width (once substracted its 3em side margins) 12 columns grid.
+The grid shipped with Lucca-UI is a fully customisable responsive procedural grid.
+
+#### Container width
+The container is defined with the `.lui.container` classes.
+It defaults to a fluid container with a 3em side margins. But you can:
+- get rid of the margins by giving it the `fitted` class
+- make it a fixed-sized container by overriding the @container-width variable in your `grid.overrides.less` theme file
+
+#### Columns
+The columns are defined with the `.lui.column` classes (the `lui` class is optional here).
+By default, the grid is 12-columns based, but you can change this number by changing the @columns variable value.
 
 #### Break-points
 
@@ -9,6 +19,7 @@ The grid has 4 different customisable break-points:
 - `tablet`: screens larger than mobile but smaller than 992px
 - `desktop`: screens under 1200px width
 - `large`: screens over 1200px
+Based on these breakpoints, you can define the actual size of a `.column` element depending on the device screensize: the `lui column mobile-6 tablet-4 desktop-3 large-2` classes will make an element take 1/2 of the screen width on mobiles, 1/3 on tablets, 1/4 on desktops and 1/6 on large screens.
 
 #### Spaced or not?
 
