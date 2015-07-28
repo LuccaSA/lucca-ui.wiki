@@ -20,6 +20,16 @@ The mixin takes two parameters : (1) the actual registered name of the icon (cf 
 }
 ```
 
+### Using attributes
+
+Finally, displaying an icon can be achieved by giving your element a `lui-icon="{iconLetter}"` attribute.
+
+##### Example
+
+``` html
+<i lui-icon="e"></i>
+```
+
 ---
 
 *All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !*
