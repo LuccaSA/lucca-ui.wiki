@@ -36,4 +36,4 @@ Pushing means moving the column to the right by a distance defined by the x vari
 ## Components support
 
 #### Menu
-Giving a `lui menu` the `container` class will all its containing items respect your application grid.
+Giving a `lui menu` the `container` class will give all its containing items respect your application grid.
