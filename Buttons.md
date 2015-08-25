@@ -2,9 +2,9 @@
 
 There are several different button styles : 
 
-- The basic (default) `lucca-button`
-- The simple-link-lookalike `lucca-button flat`
-- The modern looking `lucca-button wire`
+- The basic (default) `lui button`
+- The simple-link-lookalike `lui button flat`
+- The modern looking `lui button wire`
 
 - The bonus `fake` one, which a little peculiar : it makes an element the exact same size than a lucca-button without making it look like a button.
 
@@ -12,7 +12,7 @@ There are several different button styles :
 Adding the `large` class to any button will make it... larger !
 
 ### Icons support
-Of course, all `lucca-button(s)` support lucca icons. To display an icon on the right-side of a button, just write down `<button class="lucca-button lucca-icon-right lucca-icon-edit">Edit</button>`. [More info on icons here](https://github.com/LuccaSA/lucca-ui/wiki/Icons).
+Of course, all `lucca-button(s)` support lucca icons. To display an icon on the right-side of a button, just write down `<button class="lui button wired secondary">Edit<i class="lui icon edit right"></i></button>`. [More info on icons here](https://github.com/LuccaSA/lucca-ui/wiki/Icons).
 
 ### Colors
 Lucca-UI comes with a variety of different colours. Among them, the most important ones are the `@color-primary` and `@color-secondary` (less variables which can be overriden).
