@@ -1,4 +1,4 @@
-### Button styles
+### Styles
 
 There are several different button styles : 
 
