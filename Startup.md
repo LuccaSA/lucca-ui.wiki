@@ -25,7 +25,7 @@ After that, you must import the main lucca-ui less file in your own one (don't f
     // ====
     @import "PROJECT_PATH/bower_components/lucca-ui/src/lucca-ui";
 
-## Overriding things
+## Overriding
 
 You can choose to override some things such as colors. To do that you'll have to tell lucca-ui where to find your overridings by overriding those two variables : 
 
