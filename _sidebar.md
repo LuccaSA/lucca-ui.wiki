@@ -1,5 +1,5 @@
 **[[Home]]**
 
 **Installation**
-  * [[Installing dependencies|Installation#installing-dependencies]]
-  * [[Installing via Bower|Installation#installing-via-bower]]
+  * [[Installing via Bower|Startup#install]]
+  * [[Importing in your project|Startup#import-it]]
