@@ -10,3 +10,6 @@
   * [[Grid|Grid]]
   * [[Icon|Icon]]
   * [[Button|Button]]
+
+**Utilities**
+  * [[Responsive|Responsive-mixin]]
