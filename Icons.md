@@ -3,33 +3,25 @@
 ## Displaying an icon
 
 ### Using classes
-In order to display an icon, you have to add three css classes to a `<i></i>` element : `lui icon {nameOfTheIcon}`.
+In order to display an icon, you have to add three css classes to a `<i></i>` element : `lui icon {nameOfTheIcon}` (N.B.: {nameOfTheIcon} can consist of multiple words, such as "arrow north").
 
 To get the actual name of the icon you want to display, you can check the cheatsheet [on the demo page](http://luccasa.github.io/lucca-ui#lui-icons).
 
 ### Using the mixin
 
-You can add the icon to an element directly in your less file with the `.lui_icon_maker(@iconName, @position)` mixin.
+You can add the icon to an element directly in your less file with the `.lui_make_icon(@iconName, @position)` mixin.
 
 The mixin takes two parameters : (1) the actual registered name of the icon (cf the [demo page](http://luccasa.github.io/lucca-ui#icons)) and (2) the position of the icon ("left" or "right"), which defaults to left.
 
 ##### Example
 ``` css
 .edit-button {
-    .lui_icon_maker(edit, right);
+    .lui_make_icon(edit, right);
 }
 ```
 
 ### Using attributes
 
-Finally, displaying an icon can be achieved by giving your element a `lui-icon="{iconLetter}"` attribute.
-
-##### Example
-
-``` html
-<i lui-icon="e"></i>
-```
-
----
+Finally, displaying an icon can be achieved by giving your element a `lui-icon="{iconCharacterCode}"` attribute.
 
 *All icons were made by the Lucca designer team. Thanks to Clotilde Martin Lemerle and Léa Mendes !*
