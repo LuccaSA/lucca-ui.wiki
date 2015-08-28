@@ -1,5 +1,7 @@
 **[[Home]]**
 
-**Installation**
+**Startup**
   * [[Installing via Bower|Startup#install]]
   * [[Importing in your project|Startup#import-it]]
+  * [[Overriding defaults|Startup#overriding]]
+  * [[Demo reference|http://luccasa.github.io/lucca-ui/]]
