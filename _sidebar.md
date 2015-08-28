@@ -8,3 +8,4 @@
 
 **Elements**
   * [[Grid|Grid]]
+  * [[Icon|Icon]]
