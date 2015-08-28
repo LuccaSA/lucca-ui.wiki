@@ -5,7 +5,7 @@ You can use two mixins to take advantage of these breakpoints:
 #### Screens larger than @breakpoint
 In order to apply properties to your element if the screen size is **larger than one of the defined breakpoints**, use the `.lui_screens_larger_than(@breakpoint; @ruleset);`.
 
-#### Screens larger than @breakpoint
+#### Screens smaller than @breakpoint
 In order to apply properties to your element if the screen size is **smaller than one of the defined breakpoints**, use the `.lui_screens_smaller_than(@breakpoint; @ruleset);`.
 
 #### Example
