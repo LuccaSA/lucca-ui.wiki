@@ -7,6 +7,11 @@ In order to display an icon, you have to add three css classes to a `<i></i>` el
 
 To get the actual name of the icon you want to display, you can check the cheatsheet [on the demo page](http://luccasa.github.io/lucca-ui#lui-icons).
 
+Example:
+``` html
+<button class="lui button"><i class="lui edit icon"></i>Edit</button>
+```
+
 ### Using the mixin
 
 You can add the icon to an element directly in your less file with the `.lui_make_icon(@iconName, @position)` mixin.
