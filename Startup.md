@@ -1,4 +1,4 @@
-# Startup lucca-ui
+# Getting started with LuccaUI
 
 ## Install
 
