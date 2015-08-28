@@ -9,7 +9,7 @@ There are several different button styles :
 
 - The bonus `fake` one, which a little peculiar : it makes an element the exact same size than a LuccaUI button without making it behave like a button.
 
-##### Sizes
+### Sizes
 The button element supports sizes defined in the `@lui_sizes` variable in your `{yourThemeDirectory}/definitions/sizes.overrides.less`.
 
 ### Icon
