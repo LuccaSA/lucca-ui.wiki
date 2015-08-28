@@ -7,4 +7,4 @@
   * [[Demo reference|http://luccasa.github.io/lucca-ui/]]
 
 **Elements**
-  * [[Grid|Elements#grid]]
+  * [[Grid|Grid]]
