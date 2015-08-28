@@ -3,9 +3,13 @@
 ## Grid
 The grid shipped with Lucca-UI is a fully customisable responsive procedural grid.
 
+### Based on @breakpoints
+The grid is based on the breakpoints defined in the `@lui_breakpoints` variable in `/definitions/_breakpoints.less`.
+*These breakpoints can be normally overriden in a `/definitions/breakpoints.overrides.less` file inside your theme directory.*
+
 #### Container width
 The container is defined with the `lui container` classes.
-It defaults to a fluid container with a 3em side margins. But you can:
+It defaults to a fluid container with a responsive side margins. But you can:
 - get rid of the margins by giving it the `fitted` class
 - make it a fixed-sized container by overriding the @container-width variable in your `grid.overrides.less` theme file
 
