@@ -27,3 +27,9 @@ Must be given a **direction**: [left | right | up | down]
 
 
 ## Animation styles - static
+
+#### Bounce
+`class="lui animated bounce"`
+
+#### Pulse
+`class="lui animated pulse"`
