@@ -1,4 +1,5 @@
 LuccaUI comes with a list of breakpoints, defined (and overridable) in `core/definitions/_breakpoints.less`.
+Defaults are "mobile", "tablet", "desktop" and "large".
 
 You can use two mixins to take advantage of these breakpoints:
 
