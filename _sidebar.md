@@ -8,6 +8,7 @@
 
 **Elements**
   * [[Grid|Grid]]
+  * [[Animated|Animated]]
   * [[Icon|Icon]]
   * [[Button|Button]]
 
