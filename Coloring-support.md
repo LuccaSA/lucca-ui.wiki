@@ -19,3 +19,7 @@ Example:
     });
 }
 ```
+
+``` html
+<div class="lui red my-element"></div>
+```
