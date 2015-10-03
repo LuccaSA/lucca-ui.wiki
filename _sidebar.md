@@ -14,3 +14,4 @@
 
 **Utilities**
   * [[Responsive|Responsive-mixin]]
+  * [[Coloring Support|Coloring-support]]
