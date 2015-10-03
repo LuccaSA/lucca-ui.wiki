@@ -13,3 +13,7 @@ Example:
     });
 }
 ```
+
+``` html
+<div class="lui large my-element"></div>
+```
