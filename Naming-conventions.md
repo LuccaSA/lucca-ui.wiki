@@ -1,5 +1,5 @@
 The less framework is built around css classes composed of:
-*- the obligatory 'lui' vendor prefix*
+- *the obligatory 'lui' vendor prefix*
 
 - an element name, that defines the behavior
 - an optional element style, that changes its appearance around
