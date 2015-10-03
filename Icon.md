@@ -1,5 +1,7 @@
 *All icons used in Lucca-UI come from the "lucca-icons" font that comes with the framework, courtesy of Lucca. If you don't want/need it, just add `@enable: false` to your theme's `icon.overrides.less` file.*
 
+**The icon element, as of luccaUI 1.1.0, comes from the ["lucca-icons"](https://github.com/LuccaSA/lucca-icons) bower component**
+
 ## Displaying an icon
 
 ### Using classes
