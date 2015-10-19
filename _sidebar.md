@@ -21,6 +21,6 @@
   * [[Sizing Support|Sizing-support]]
 
 **Contribute**
-  * [[Checkout and build (WIP)|Checkout-and-build]]
-  * [[Run karma tests (WIP)|Karma]]
-  * [[Run protractor tests (WIP)|Protractor]]
+  * [[Checkout and build (WIP)|contribute#checkout-and-build]]
+  * [[Run karma tests (WIP)|contribute#karma-tests]]
+  * [[Run protractor tests (WIP)|contribute#protractor-tests]]
