@@ -69,10 +69,10 @@ Theming consists in overriding said defaults based on your needs. It must be not
     );
 ```
 
-Note: You need to tell your scss transpiler where your theme can be found through the `loadPath` variable. You need to pass these paths to your transpiler:
+Note: You need to tell your scss transpiler where your theme can be found through the `includePaths` (for grunt-sass) variable. You need to pass these paths to your transpiler:
 
 ```
-loadPath: [
+includePaths: [
     'bower_components/lucca-ui/scss',
     'bower_components/lucca-icons/src',
     'path/to/your/theme'
