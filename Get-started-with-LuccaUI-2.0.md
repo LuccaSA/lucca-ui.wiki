@@ -47,7 +47,7 @@ Note: you can disable prefixing by setting the `$prefix` variable to null, ie `$
 
 ## Objects: references, adjectives, elements, utilities and plugins
 
-There are several different objects in LuccaUI:
+There are several distinct objects in LuccaUI:
 
 - **references**: these are pure variables that do not define any style by themselves. They serve as common references for the other objects. The color scheme, or the sizing scale, are references.
 - **adjectives**: these are global adjectives that can be applied to anything. It applies a set of properties to said element. The raised shadow effect and rounded border-radius are examples of adjectives. *Note: adjectives are often used as @extend basis.*
