@@ -53,7 +53,7 @@ There are several distinct objects in LuccaUI:
 - **adjectives**: these are global adjectives that can be applied to anything. It applies a set of properties to said element. The raised shadow effect and rounded border-radius are examples of adjectives. *Note: adjectives are often used as @extend basis.*
 - **elements**: these are the meat of the framework. They are your semantic UI building blocks: `button`, `label`, `menu`, and so on... They often have different styles (`filling button`, `wired button`) and extras.
 - **utilities**: a collection of mixins and functions.
-- **plugins**: elements that do not have their place in the core framework but nonetheless distributed in the component all the same. The main plugin is the `angular-ui-reskin` one, which can be used as an alternative stylistic approach to Bootstrap for Angular UI Bootstrap components.
+- **plugins**: elements that do not have their place in the core framework but are nonetheless distributed in the component all the same. The main plugin is the `angular-ui-reskin` one, which can be used as an alternative stylistic approach to Bootstrap for Angular UI Bootstrap components.
 
 ## Theming
 
