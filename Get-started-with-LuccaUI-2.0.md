@@ -5,7 +5,7 @@ One of the core principles behind luccaUI was to get a style framework that does
 - Using a namespace
 - Prefixing all classes
 
-Note: both options are not mutually exclusive. You can use both if so desired.
+> Note: both options are not mutually exclusive. You can use both if so desired.
 
 #### Namespacing luccaUI
 
@@ -42,7 +42,7 @@ $prefix: ".lucca";
 <button class="lucca primary button">My button</button>
 ```
 
-Note: you can disable prefixing by setting the `$prefix` variable to null, ie `$prefix: '';`.
+> Note: you can disable prefixing by setting the `$prefix` variable to null, ie `$prefix: '';`.
 
 
 ## Objects: references, adjectives, elements, utilities and plugins
@@ -69,7 +69,7 @@ Theming consists in overriding said defaults based on your needs. It must be not
     );
 ```
 
-Note: You need to tell your scss transpiler where your theme can be found through the `includePaths` (for grunt-sass) variable. You need to pass these paths to your transpiler:
+> Note: You need to tell your scss transpiler where your theme can be found through the `includePaths` (for grunt-sass) variable. You need to pass these paths to your transpiler:
 
 ```
 includePaths: [
