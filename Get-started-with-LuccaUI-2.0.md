@@ -5,7 +5,7 @@ One of the core principles behind luccaUI was to get a style framework that does
 - Using a namespace
 - Prefixing all classes
 
-Note: both options are not mutually exclusive. You can use both if desired.
+Note: both options are not mutually exclusive. You can use both if so desired.
 
 #### Namespacing luccaUI
 
