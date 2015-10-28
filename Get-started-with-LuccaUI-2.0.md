@@ -57,6 +57,8 @@ There are several distinct objects in LuccaUI:
 
 ## Theming
 
+[[More about theming|Theming-(2.0)]]
+
 LuccaUI comes with sensible defaults, but most of the elements styles can be customized. This is where the **theming** feature comes in.
 
 Theming consists in overriding said defaults based on your needs. It must be noted that any theme will inherit all the defaults set in the luccaUI default theme. Say you want to change the color scheme (which is a `reference`) of luccaUI in your project:
