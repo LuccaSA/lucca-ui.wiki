@@ -26,6 +26,8 @@ The `$luiTheme` variable is global and thus can be accessed anywhere in your pro
 
 ## Retrieving theme variables
 
+`$props: lui_theme($componentType, $componentName, $keys...);`
+
 Here is a quick and dirty example:
 ```scss
 $namespace: '#myApp';
