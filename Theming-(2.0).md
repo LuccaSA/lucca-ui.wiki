@@ -1,3 +1,26 @@
+## Theme structure
+All theme variables are saved in a map with the following structure:
+
+```scss
+$luiTheme: (
+    references: (
+        colors: (...),
+        sizes: (...),
+        breakpoints: (...)
+    ),
+
+    adjectives: (
+        stuck: (...),
+        ...
+    ),
+
+    elements: (
+        button: (...),
+        ...
+    )
+);
+```
+
 ## Retrieving theme variables
 
 Here is a quick and dirty example:
