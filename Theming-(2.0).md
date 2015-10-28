@@ -73,3 +73,10 @@ $namespace: '#myApp';
 	// `map-extend()` allows you to merge two maps
 }
 ```
+
+## About colorschemes
+
+A color in LuccaUI consists of several properties: 
+- `color`: The actual 'main' color
+- `text`: The color of text that would be displayed over such main color
+- `lod` ('light on dark'): A boolean precising if text would be written in a lighter color
