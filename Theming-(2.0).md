@@ -21,6 +21,9 @@ $luiTheme: (
 );
 ```
 
+The `$luiTheme` variable is global and thus can be accessed anywhere in your project (or your namespace if you use the namespaced distribution).
+
+
 ## Retrieving theme variables
 
 Here is a quick and dirty example:
