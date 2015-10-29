@@ -12,16 +12,24 @@ Next, you may want to automate transpilation through the use of Grunt (or Gulp).
 
 ```javascript
 ...
-    options: {
-        outputStyle: 'compressed', // For example!
-        includePaths: [
-            "{path/to/}bower_components",
-            "{path/to/}bower_components/themes/sample", // Add this if your don't want your own theme to be exhaustive
-            "{path/to/your/lucca-ui/theme}", // If you have overrides
+options:{
+	outputStyle: 'expanded',
+	sourcemap: 'inline',
+	includePaths: [
+		// (optional) Path to your project's scss files
+		// This will enable you to omit "scss/[...]" when importing scss files
+		'scss',
 
-            "path/to/your/project/scss/files" // ...
-        ]
-    }
+		// Path to your lucca-ui theme overrides
+		'scss/my-theme',
+		// Path to your bower_components project directory
+		'bower_components',
+		// Path to your lucca-ui bowe component
+		'bower_components/lucca-ui',
+		// Add this in order to be able to create a partial (non exhaustive) theme
+		'bower_components/lucca-ui/themes/sample',
+	],
+},
 ...
 
 ```
