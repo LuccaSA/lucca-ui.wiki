@@ -22,9 +22,7 @@ options:{
 
 		// Path to your lucca-ui theme overrides
 		'scss/my-theme',
-		// Path to your bower_components project directory
-		'bower_components',
-		// Path to your lucca-ui bowe component
+		// Path to your lucca-ui bower component
 		'bower_components/lucca-ui',
 		// Add this in order to be able to create a partial (non exhaustive) theme
 		'bower_components/lucca-ui/themes/sample',
