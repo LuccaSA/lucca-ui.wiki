@@ -8,14 +8,14 @@ For example, install the `node-sass` wrapper: `npm install node-sass`.
 
 Next, you may want to automate transpilation through the use of Grunt (or Gulp). We won't explain how to create a task in one of these automators here. Nevertheless, it must be noted that you need to give libsass several paths for it to be able to find all the files required for your project:
 
-```
+```json
 ...
     options: {
         outputStyle: 'compressed', // For example!
         includePaths: [
             "{path/to/}bower_components",
             "{path/to/}bower_components/themes/sample", // Add this if your don't want your own theme to be exhaustive
-            "{path/to/your/lucca-ui/theme",
+            "{path/to/your/lucca-ui/theme}",
 
             "path/to/your/project/scss/files" // ...
         ]
