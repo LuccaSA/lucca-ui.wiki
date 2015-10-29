@@ -13,7 +13,7 @@ Next, you may want to automate transpilation through the use of Grunt (or Gulp).
 ```javascript
 ...
 options:{
-	outputStyle: 'expanded',
+	outputStyle: 'compressed', // 'expanded', 'compressed', 'compact'
 	sourcemap: 'inline',
 	includePaths: [
 		// (optional) Path to your project's scss files
