@@ -16,9 +16,9 @@ Say you want to change the color scheme (which is a `reference`) of luccaUI in y
 
 ```
 includePaths: [
-    'bower_components/lucca-ui/scss',
-    'bower_components/lucca-icons/src',
-    'path/to/your/theme'
+    'path/to/your/theme',
+    // Fallback if a file is missing from your custom theme
+    'bower_components/lucca-ui/scss/themes/sample'
 ]
 ```
 
