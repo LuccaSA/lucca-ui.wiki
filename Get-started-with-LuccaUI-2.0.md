@@ -8,7 +8,7 @@ For example, install the `node-sass` wrapper: `npm install node-sass`.
 
 Next, you may want to automate transpilation through the use of Grunt (or Gulp). We won't explain how to create a task in one of these automators here. Nevertheless, it must be noted that you need to give libsass several paths for it to be able to find all the files required for your project:
 
-```json
+```javascript
 ...
     options: {
         outputStyle: 'compressed', // For example!
