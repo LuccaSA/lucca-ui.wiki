@@ -32,6 +32,17 @@ options:{
 
 ```
 
+## Include lucca-ui in your project!
+
+`your/project/scss/main.scss`
+```scss
+$namespace: "#myAwesomeApp";
+
+#{$namespace} {
+    @import "bower_components/lucca-ui/scss/lucca-ui.namespaced";
+}
+```
+
 # General
 ## Namespace & prefix
 
