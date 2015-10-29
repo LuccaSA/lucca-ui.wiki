@@ -63,7 +63,7 @@ In practice:
     // You need to tell luccaUI about the namespacing selector
     $namespace: "#myApp";
     // Then import the namespaced project
-    @import "/bower_components/lucca-ui/scss/lucca-ui.namespaced";
+    @import "bower_components/lucca-ui/scss/lucca-ui.namespaced";
 }
 ```
 
@@ -71,7 +71,7 @@ In this case, luccaUI styles will only apply to elements placed inside the `<div
 
 If your don't want to namespace luccaUI, just import the global dist like this:
 ```scss
-@import "bower_components/lucca-ui/scss/lucca-ui.global.scss";
+@import "bower_components/lucca-ui/scss/lucca-ui.global";
 ```
 
 
