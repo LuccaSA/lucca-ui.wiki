@@ -20,12 +20,12 @@ options:{
 		// This will enable you to omit "scss/[...]" when importing scss files
 		'scss',
 
-		// (optional) Path to your lucca-ui theme overrides
+		// Path to your lucca-ui theme overrides
 		'scss/my-theme',
-		// Path to your lucca-ui bower component
-		'bower_components/lucca-ui',
 		// Add this in order to be able to create a partial (non exhaustive) theme
-		'bower_components/lucca-ui/themes/sample',
+		// As of yet (sass 3), there's no way to make an @import optional
+		// See here: https://github.com/sass/sass/issues/779
+		'bower_components/lucca-ui/scss/themes/sample',
 	],
 },
 ...
