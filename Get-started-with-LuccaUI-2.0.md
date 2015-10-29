@@ -1,7 +1,9 @@
 # Install
 
+## Bower to the rescue
 Run `bower install lucca-ui` in your favorite command tool.
 
+## Tranpiling
 In order to compile your project scss files (and luccaUI!), you will need a sass transpiler of your choice. The original Ruby transpiler is fine, but we strongly recommend using a libSass based one.
 
 For example, install the `node-sass` wrapper: `npm install node-sass`.
