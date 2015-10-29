@@ -16,10 +16,6 @@ options:{
 	outputStyle: 'compressed', // 'expanded', 'compressed', 'compact'
 	sourcemap: 'inline',
 	includePaths: [
-		// (optional) Path to your project's scss files
-		// This will enable you to omit "scss/[...]" when importing scss files
-		'scss',
-
 		// (optional) Path to your lucca-ui theme overrides
 		'scss/my-theme',
 
