@@ -105,26 +105,6 @@ There are several distinct objects in LuccaUI:
 
 LuccaUI comes with sensible defaults, but most of the elements styles can be customized. This is where the **theming** feature comes in.
 
-Theming consists in overriding said defaults based on your needs. It must be noted that any theme will inherit all the defaults set in the luccaUI default theme. Say you want to change the color scheme (which is a `reference`) of luccaUI in your project:
-
-`myTheme/core/references/_colors.overrides.scss`
-```scss
-    $myTheme: (
-        primary: (class: "primary", color: #E8E8E8, text: #FFF, lod: true),
-        secondary: (class: "secondary", color: #4A4A4A, text: #FFF, lod: true)
-    );
-```
-
-> Note: You need to tell your scss transpiler where your theme can be found through the `includePaths` (for grunt-sass) variable. You need to pass these paths to your transpiler:
-
-```
-includePaths: [
-    'bower_components/lucca-ui/scss',
-    'bower_components/lucca-icons/src',
-    'path/to/your/theme'
-]
-```
-
-Note: the easiest way to create your own custom theme is to duplicate the '/lucca-ui/themes/sample' directory in your project and use it as a basis.
+Theming consists in overriding said defaults based on your needs. It must be noted that any theme will inherit all the defaults set in the luccaUI default theme.
 
 [[More about theming|Theming-(2.0)]]
