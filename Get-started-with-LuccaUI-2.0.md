@@ -15,7 +15,7 @@ Next, you may want to automate transpilation through the use of Grunt (or Gulp).
         includePaths: [
             "{path/to/}bower_components",
             "{path/to/}bower_components/themes/sample", // Add this if your don't want your own theme to be exhaustive
-            "{path/to/your/lucca-ui/theme}",
+            "{path/to/your/lucca-ui/theme}", // If you have overrides
 
             "path/to/your/project/scss/files" // ...
         ]
