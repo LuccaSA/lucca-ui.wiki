@@ -20,7 +20,7 @@ options:{
 		// This will enable you to omit "scss/[...]" when importing scss files
 		'scss',
 
-		// Path to your lucca-ui theme overrides
+		// (optional) Path to your lucca-ui theme overrides
 		'scss/my-theme',
 		// Path to your lucca-ui bower component
 		'bower_components/lucca-ui',
