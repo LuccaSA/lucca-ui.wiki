@@ -20,7 +20,7 @@ options:{
 		// This will enable you to omit "scss/[...]" when importing scss files
 		'scss',
 
-		// Path to your lucca-ui theme overrides
+		// (optional) Path to your lucca-ui theme overrides
 		'scss/my-theme',
 		// Add this in order to be able to create a partial (non exhaustive) theme
 		// As of yet (sass 3), there's no way to make an @import optional
