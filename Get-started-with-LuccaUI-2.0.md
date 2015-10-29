@@ -1,3 +1,29 @@
+# Install
+
+Run `bower install lucca-ui` in your favorite command tool.
+
+In order to compile your project scss files (and luccaUI!), you will need a sass transpiler of your choice. The original Ruby transpiler is fine, but we strongly recommend using a libSass based one.
+
+For example, install the `node-sass` wrapper: `npm install node-sass`.
+
+Next, you may want to automate transpilation through the use of Grunt (or Gulp). We won't explain how to create a task in one of these automators here. Nevertheless, it must be noted that you need to give libsass several paths for it to be able to find all the files required for your project:
+
+```
+...
+    options: {
+        outputStyle: 'compressed', // For example!
+        includePaths: [
+            "{path/to/}bower_components",
+            "{path/to/}bower_components/themes/sample", // Add this if your don't want your own theme to be exhaustive
+            "{path/to/your/lucca-ui/theme",
+
+            "path/to/your/project/scss/files" // ...
+        ]
+    }
+...
+
+```
+
 ## Namespace & prefix
 
 One of the core principles behind luccaUI was to get a style framework that does not bleed accross your page. There are two ways to achieve this:
