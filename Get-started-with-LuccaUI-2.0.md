@@ -26,6 +26,7 @@ Next, you may want to automate transpilation through the use of Grunt (or Gulp).
 
 ```
 
+# General
 ## Namespace & prefix
 
 One of the core principles behind luccaUI was to get a style framework that does not bleed accross your page. There are two ways to achieve this:
