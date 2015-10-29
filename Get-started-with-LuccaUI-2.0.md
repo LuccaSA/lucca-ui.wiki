@@ -8,7 +8,7 @@ In order to compile your project scss files (and luccaUI!), you will need a sass
 
 For example, install the `node-sass` wrapper: `npm install node-sass`.
 
-Next, you may want to automate transpilation through the use of Grunt (or Gulp). We won't explain how to create a task in one of these automators here. Nevertheless, it must be noted that you need to give libsass several paths for it to be able to find all the files required for your project:
+Next, you may want to automate transpilation through the use of Grunt (or Gulp). We won't explain how to create a task in one of these automators here (`grunt-sass` is awesome for Grunt). Nevertheless, it must be noted that you need to give libsass several paths for it to be able to find all the files required for your project:
 
 ```javascript
 ...
