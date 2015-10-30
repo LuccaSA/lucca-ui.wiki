@@ -4,11 +4,14 @@ Theming consists in overriding said defaults based on your needs. It must be not
 
 Say you want to change the color scheme (which is a `reference`) of luccaUI in your project:
 
-`myTheme/core/references/_colors.overrides.scss`
+`myTheme/core/references/_palettes.overrides.scss`
 ```scss
     $myTheme: (
-        primary: (class: "primary", color: #E8E8E8, text: #FFF, lod: true),
-        secondary: (class: "secondary", color: #4A4A4A, text: #FFF, lod: true)
+	colors: (
+		grey: 		( class: "grey", 		color: #666, 	text: #fff ),
+		light: 		( class: "light", 		color: #CCC, 	text: #666 )
+        ),
+        manipulations: (...)
     );
 ```
 
@@ -30,7 +33,7 @@ All theme variables are saved in a map with the following structure:
 ```scss
 $luiTheme: (
     references: (
-        colors: (...),
+        palettes: (...),
         sizes: (...),
         breakpoints: (...)
     ),
@@ -52,7 +55,7 @@ The `$luiTheme` variable is global and thus can be accessed anywhere in your pro
 
 ## Retrieving theme variables
 
-`$props: lui_theme($componentType, $componentName, $keys...);`
+`$props: luiTheme($componentType, $componentName, $keys...);`
 
 Here is a quick and dirty example:
 ```scss
