@@ -67,22 +67,23 @@ $namespace: '#myApp';
 	// -------------------------------------------------------------------------
 
 	// Retrieving references
-	$colorSchemes: lui_theme(reference, colors);
+	$colorPalettes: luiPalettes();
 	$sizes: lui_theme(reference, sizes);
 	$breakpoints: lui_theme(reference, breakpoints);
 
 	// Retrieving a given element variable
 	$overlayBackground: lui_theme(element, overlay, background);
-	$primaryColor: lui_theme(reference, colors, primary, color);
+	$primaryColor: luiPalette(primary, color);
+	$darkerPrimaryColor: luiPalette(primary, color, darker);
 
 	// Example use:
 
-	@each $schemeName, $scheme in $colorSchemes {
-		&.#{map-get($scheme, class)} {
-			background-color: map-get($scheme, color);
-			color: map-get($scheme, text);
-			@if lod {
-				text-shadow: 0 1px 1px darken(map-get($scheme, color), 10);
+	@each $paletteName, $palette in $colorPalettes {
+		&.#{map-get($palette, class)} {
+			background-color: map-get($palette, color);
+			color: map-get($palette, text);
+			@if luiIsLod($palette) {
+				text-shadow: 0 1px 1px luiPalette($paletteName, color, dark);
 			}
 		}
 	}
