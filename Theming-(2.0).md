@@ -68,11 +68,11 @@ $namespace: '#myApp';
 
 	// Retrieving references
 	$colorPalettes: luiPalettes();
-	$sizes: lui_theme(reference, sizes);
-	$breakpoints: lui_theme(reference, breakpoints);
+	$sizes: luiTheme(reference, sizes);
+	$breakpoints: luiTheme(reference, breakpoints);
 
 	// Retrieving a given element variable
-	$overlayBackground: lui_theme(element, overlay, background);
+	$overlayBackground: luiTheme(element, overlay, background);
 	$primaryColor: luiPalette(primary, color);
 	$darkerPrimaryColor: luiPalette(primary, color, darker);
 
