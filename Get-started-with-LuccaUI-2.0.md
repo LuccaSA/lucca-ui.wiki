@@ -33,9 +33,7 @@ options:{
 
 `your/project/scss/main.scss`
 ```scss
-$namespace: "#myAwesomeApp";
-
-#{$namespace} {
+#myAwesomeApp {
     @import "bower_components/lucca-ui/scss/lucca-ui.namespaced";
 }
 ```
@@ -57,8 +55,6 @@ The idea is to import luccaUI in a specific namespace, ie an html selector. Thus
 In practice:
 ```scss
 #myApp {
-    // You need to tell luccaUI about the namespacing selector
-    $namespace: "#myApp";
     // Then import the namespaced project
     @import "bower_components/lucca-ui/scss/lucca-ui.namespaced";
 }
