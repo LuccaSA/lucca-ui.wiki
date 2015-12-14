@@ -55,7 +55,6 @@ The idea is to import luccaUI in a specific namespace, ie an html selector. Thus
 In practice:
 ```scss
 #myApp {
-    // Then import the namespaced project
     @import "bower_components/lucca-ui/scss/lucca-ui.namespaced";
 }
 ```
