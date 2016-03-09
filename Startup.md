@@ -8,7 +8,7 @@ First install lucca-ui by lauching the following command in your project directo
 
 ***
 
-**Important**: Lucca-ui has no real dependencies, but it is highly recommended to use both `bootstrap` (ui-bootstrap) and `normalize` (css reset). 
+**Important**: Lucca-ui has no real dependencies, but it is highly recommended to use `normalize` (css reset). 
 
 ***
 
