@@ -35,7 +35,7 @@ module Lui.Directives {
 	"use strict";
 
 	export class LuidMyDirectiveController {
-		public static IID: string = "LuidMyDirectiveController";
+		public static IID: string = "luidMyDirectiveController";
 		public static $inject: Array<string> = ["$scope"];
 
 		constructor($scope: IMydirectiveScope) {
@@ -67,8 +67,8 @@ module Lui.Directives {
 	export class LuidMydirective implements angular.IDirective {
 
 		public static defaultHeight = 20;
-		public static IID = "LuidMydirective";
-		public controller = "LuidMydirectiveController";
+		public static IID = "luidMydirective";
+		public controller = "luidMydirectiveController";
 		public restrict = "AE";
 		public scope = { header: "=", height: "@", datas: "=" };
 		public templateUrl = "lui/templates/mydirective/mydirective.html";
