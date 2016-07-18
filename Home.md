@@ -1,7 +1,5 @@
 Welcome to the lucca-ui wiki!
 
-[Do you want to use Lucca-ui ?](https://github.com/LuccaSA/lucca-ui/wiki/Startup)
-
 **Get started with Lucca UI 2.0**
   * [[Install|Get-started-with-LuccaUI-2.0#install]]
   * [[Transpiling|Get-started-with-LuccaUI-2.0#transpiling]]
